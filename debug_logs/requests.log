@@ -1,0 +1,177 @@
+[2025-08-05T07:47:41.950807] RAW: { `query`: `game mechanics core functionality systems`, `sources`: `[\"After Inc\"]` }
+[2025-08-05T07:47:41.951169] PROCESSED: {"query": "game mechanics core functionality systems","sources": ["After Inc"] }
+[2025-08-05T07:47:41.951302] VALID: JSON validation successful
+[2025-08-05T09:10:39.978178] === New request received ===
+[2025-08-05T09:10:39.978405] RAW: {"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"claude-ai","version":"0.1.0"}},"jsonrpc":"2.0","id":0}
+[2025-08-05T09:10:39.978772] PROCESSED: {"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"claude-ai","version":"0.1.0"}},"jsonrpc":"2.0","id":0}
+[2025-08-05T09:10:39.978877] VALID: JSON validation successful
+[2025-08-05T09:10:39.978964] Successfully parsed message: response
+[2025-08-05T09:10:39.979020] Message sent to MCP server
+[2025-08-05T09:11:02.725623] === New request received ===
+[2025-08-05T09:11:02.726199] RAW: {"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"claude-ai","version":"0.1.0"}},"jsonrpc":"2.0","id":0}
+[2025-08-05T09:11:02.726901] PROCESSED: {"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"claude-ai","version":"0.1.0"}},"jsonrpc":"2.0","id":0}
+[2025-08-05T09:11:02.727153] VALID: JSON validation successful
+[2025-08-05T09:11:02.729525] Successfully parsed message: response
+[2025-08-05T09:11:02.729871] Message sent to MCP server
+[2025-08-05T09:11:02.743967] === New request received ===
+[2025-08-05T09:11:02.744427] RAW: {"method":"notifications/initialized","jsonrpc":"2.0"}
+[2025-08-05T09:11:02.744676] PROCESSED: {"method":"notifications/initialized","jsonrpc":"2.0"}
+[2025-08-05T09:11:02.744809] VALID: JSON validation successful
+[2025-08-05T09:11:02.744882] Successfully parsed message: response
+[2025-08-05T09:11:02.745062] Message sent to MCP server
+[2025-08-05T09:11:02.753200] === New request received ===
+[2025-08-05T09:11:02.753438] RAW: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":1}
+[2025-08-05T09:11:02.754074] PROCESSED: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":1}
+[2025-08-05T09:11:02.754463] VALID: JSON validation successful
+[2025-08-05T09:11:02.754828] Successfully parsed message: response
+[2025-08-05T09:11:02.755031] Message sent to MCP server
+[2025-08-05T09:11:02.756141] === New request received ===
+[2025-08-05T09:11:02.756267] RAW: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":2}
+[2025-08-05T09:11:02.756469] PROCESSED: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":2}
+[2025-08-05T09:11:02.756601] VALID: JSON validation successful
+[2025-08-05T09:11:02.756654] Successfully parsed message: response
+[2025-08-05T09:11:02.756838] Message sent to MCP server
+[2025-08-05T09:11:02.773636] === New request received ===
+[2025-08-05T09:11:02.773930] RAW: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":3}
+[2025-08-05T09:11:02.774171] PROCESSED: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":3}
+[2025-08-05T09:11:02.774304] VALID: JSON validation successful
+[2025-08-05T09:11:02.774377] Successfully parsed message: response
+[2025-08-05T09:11:02.774506] Message sent to MCP server
+[2025-08-05T09:11:03.395221] === New request received ===
+[2025-08-05T09:11:03.396250] RAW: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":4}
+[2025-08-05T09:11:03.396562] PROCESSED: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":4}
+[2025-08-05T09:11:03.396688] VALID: JSON validation successful
+[2025-08-05T09:11:03.396772] Successfully parsed message: response
+[2025-08-05T09:11:03.396929] Message sent to MCP server
+[2025-08-05T09:11:03.397555] === New request received ===
+[2025-08-05T09:11:03.397631] RAW: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":5}
+[2025-08-05T09:11:03.397818] PROCESSED: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":5}
+[2025-08-05T09:11:03.397929] VALID: JSON validation successful
+[2025-08-05T09:11:03.397979] Successfully parsed message: response
+[2025-08-05T09:11:03.398106] Message sent to MCP server
+[2025-08-05T09:11:03.402473] === New request received ===
+[2025-08-05T09:11:03.402752] RAW: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":6}
+[2025-08-05T09:11:03.403060] PROCESSED: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":6}
+[2025-08-05T09:11:03.403206] VALID: JSON validation successful
+[2025-08-05T09:11:03.403288] Successfully parsed message: response
+[2025-08-05T09:11:03.403384] Message sent to MCP server
+[2025-08-05T09:11:03.423412] === New request received ===
+[2025-08-05T09:11:03.423965] RAW: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":7}
+[2025-08-05T09:11:03.424547] PROCESSED: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":7}
+[2025-08-05T09:11:03.425069] VALID: JSON validation successful
+[2025-08-05T09:11:03.425365] Successfully parsed message: response
+[2025-08-05T09:11:03.425504] Message sent to MCP server
+[2025-08-05T09:11:03.426456] === New request received ===
+[2025-08-05T09:11:03.426617] RAW: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":8}
+[2025-08-05T09:11:03.426830] PROCESSED: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":8}
+[2025-08-05T09:11:03.427226] VALID: JSON validation successful
+[2025-08-05T09:11:03.427477] Successfully parsed message: response
+[2025-08-05T09:11:03.428114] Message sent to MCP server
+[2025-08-05T09:11:03.429707] === New request received ===
+[2025-08-05T09:11:03.429832] RAW: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":9}
+[2025-08-05T09:11:03.430063] PROCESSED: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":9}
+[2025-08-05T09:11:03.430214] VALID: JSON validation successful
+[2025-08-05T09:11:03.430283] Successfully parsed message: response
+[2025-08-05T09:11:03.430462] Message sent to MCP server
+[2025-08-05T09:11:03.431013] === New request received ===
+[2025-08-05T09:11:03.431096] RAW: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":10}
+[2025-08-05T09:11:03.431290] PROCESSED: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":10}
+[2025-08-05T09:11:03.431439] VALID: JSON validation successful
+[2025-08-05T09:11:03.431492] Successfully parsed message: response
+[2025-08-05T09:11:03.431605] Message sent to MCP server
+[2025-08-05T09:11:03.432496] === New request received ===
+[2025-08-05T09:11:03.432599] RAW: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":11}
+[2025-08-05T09:11:03.432837] PROCESSED: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":11}
+[2025-08-05T09:11:03.433004] VALID: JSON validation successful
+[2025-08-05T09:11:03.433122] Successfully parsed message: response
+[2025-08-05T09:11:03.433639] Message sent to MCP server
+[2025-08-05T09:11:03.437790] === New request received ===
+[2025-08-05T09:11:03.438020] RAW: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":12}
+[2025-08-05T09:11:03.438245] PROCESSED: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":12}
+[2025-08-05T09:11:03.438422] VALID: JSON validation successful
+[2025-08-05T09:11:03.438579] Successfully parsed message: response
+[2025-08-05T09:11:03.438896] Message sent to MCP server
+[2025-08-05T09:11:03.470784] === New request received ===
+[2025-08-05T09:11:03.471637] RAW: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":13}
+[2025-08-05T09:11:03.471954] PROCESSED: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":13}
+[2025-08-05T09:11:03.472188] VALID: JSON validation successful
+[2025-08-05T09:11:03.472290] Successfully parsed message: response
+[2025-08-05T09:11:03.472411] Message sent to MCP server
+[2025-08-05T09:11:03.472968] === New request received ===
+[2025-08-05T09:11:03.473043] RAW: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":14}
+[2025-08-05T09:11:03.473219] PROCESSED: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":14}
+[2025-08-05T09:11:03.473336] VALID: JSON validation successful
+[2025-08-05T09:11:03.473384] Successfully parsed message: response
+[2025-08-05T09:11:03.473500] Message sent to MCP server
+[2025-08-05T09:11:03.477777] === New request received ===
+[2025-08-05T09:11:03.478274] RAW: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":15}
+[2025-08-05T09:11:03.478681] PROCESSED: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":15}
+[2025-08-05T09:11:03.478830] VALID: JSON validation successful
+[2025-08-05T09:11:03.478911] Successfully parsed message: response
+[2025-08-05T09:11:03.479043] Message sent to MCP server
+[2025-08-05T09:11:03.752592] === New request received ===
+[2025-08-05T09:11:03.754433] RAW: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":16}
+[2025-08-05T09:11:03.754725] PROCESSED: {"method":"tools/list","params":{},"jsonrpc":"2.0","id":16}
+[2025-08-05T09:11:03.754910] VALID: JSON validation successful
+[2025-08-05T09:11:03.755163] Successfully parsed message: response
+[2025-08-05T09:11:03.755311] Message sent to MCP server
+[2025-08-05T09:11:03.756280] === New request received ===
+[2025-08-05T09:11:03.756526] RAW: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":17}
+[2025-08-05T09:11:03.756784] PROCESSED: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":17}
+[2025-08-05T09:11:03.756914] VALID: JSON validation successful
+[2025-08-05T09:11:03.756982] Successfully parsed message: response
+[2025-08-05T09:11:03.757088] Message sent to MCP server
+[2025-08-05T09:11:03.769052] === New request received ===
+[2025-08-05T09:11:03.770546] RAW: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":18}
+[2025-08-05T09:11:03.770955] PROCESSED: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":18}
+[2025-08-05T09:11:03.773324] VALID: JSON validation successful
+[2025-08-05T09:11:03.773410] Successfully parsed message: response
+[2025-08-05T09:11:03.773507] Message sent to MCP server
+[2025-08-05T09:11:39.396207] === New request received ===
+[2025-08-05T09:11:39.397052] RAW: {"method":"tools/call","params":{"name":"list_sources","arguments":{}},"jsonrpc":"2.0","id":19}
+[2025-08-05T09:11:39.397372] PROCESSED: {"method":"tools/call","params":{"name":"list_sources","arguments":{}},"jsonrpc":"2.0","id":19}
+[2025-08-05T09:11:39.397583] VALID: JSON validation successful
+[2025-08-05T09:11:39.397936] Successfully parsed message: response
+[2025-08-05T09:11:39.398169] Message sent to MCP server
+[2025-08-05T09:11:47.427725] === New request received ===
+[2025-08-05T09:11:47.427955] RAW: {"method":"tools/call","params":{"name":"query_rag","arguments":{"query":"game overview mechanics gameplay core features","sources":"[\"After Inc\"]"}},"jsonrpc":"2.0","id":20}
+[2025-08-05T09:11:47.428195] PROCESSED: {"method":"tools/call","params":{"name":"query_rag","arguments":{"query":"game overview mechanics gameplay core features","sources":"[\"After Inc\"]"}},"jsonrpc":"2.0","id":20}
+[2025-08-05T09:11:47.428347] VALID: JSON validation successful
+[2025-08-05T09:11:47.428440] Successfully parsed message: response
+[2025-08-05T09:11:47.428522] Message sent to MCP server
+[2025-08-05T09:11:59.014266] === New request received ===
+[2025-08-05T09:11:59.015796] RAW: {"method":"tools/call","params":{"name":"query_rag","arguments":{"query":"After Inc game overview","sources":"[\"After Inc\"]"}},"jsonrpc":"2.0","id":21}
+[2025-08-05T09:11:59.016128] PROCESSED: {"method":"tools/call","params":{"name":"query_rag","arguments":{"query":"After Inc game overview","sources":"[\"After Inc\"]"}},"jsonrpc":"2.0","id":21}
+[2025-08-05T09:11:59.016300] VALID: JSON validation successful
+[2025-08-05T09:11:59.016447] Successfully parsed message: response
+[2025-08-05T09:11:59.016582] Message sent to MCP server
+[2025-08-05T09:21:04.273213] === New request received ===
+[2025-08-05T09:21:04.274466] RAW: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":22}
+[2025-08-05T09:21:04.275106] PROCESSED: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":22}
+[2025-08-05T09:21:04.275383] VALID: JSON validation successful
+[2025-08-05T09:21:04.275924] Successfully parsed message: response
+[2025-08-05T09:21:04.276369] Message sent to MCP server
+[2025-08-05T09:21:04.294090] === New request received ===
+[2025-08-05T09:21:04.294484] RAW: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":23}
+[2025-08-05T09:21:04.295111] PROCESSED: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":23}
+[2025-08-05T09:21:04.295392] VALID: JSON validation successful
+[2025-08-05T09:21:04.295517] Successfully parsed message: response
+[2025-08-05T09:21:04.295638] Message sent to MCP server
+[2025-08-05T09:31:04.248664] === New request received ===
+[2025-08-05T09:31:04.259163] RAW: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":24}
+[2025-08-05T09:31:04.260765] PROCESSED: {"method":"resources/list","params":{},"jsonrpc":"2.0","id":24}
+[2025-08-05T09:31:04.262222] VALID: JSON validation successful
+[2025-08-05T09:31:04.264174] Successfully parsed message: response
+[2025-08-05T09:31:04.265438] Message sent to MCP server
+[2025-08-05T09:31:04.283947] === New request received ===
+[2025-08-05T09:31:04.284285] RAW: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":25}
+[2025-08-05T09:31:04.284727] PROCESSED: {"method":"prompts/list","params":{},"jsonrpc":"2.0","id":25}
+[2025-08-05T09:31:04.285187] VALID: JSON validation successful
+[2025-08-05T09:31:04.285524] Successfully parsed message: response
+[2025-08-05T09:31:04.285723] Message sent to MCP server
+[2025-08-05T09:38:22.387469] === New request received ===
+[2025-08-05T09:38:22.388328] RAW: {"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"claude-ai","version":"0.1.0"}},"jsonrpc":"2.0","id":0}
+[2025-08-05T09:38:22.388619] PROCESSED: {"method":"initialize","params":{"protocolVersion":"2025-06-18","capabilities":{},"clientInfo":{"name":"claude-ai","version":"0.1.0"}},"jsonrpc":"2.0","id":0}
+[2025-08-05T09:38:22.388734] VALID: JSON validation successful
+[2025-08-05T09:38:22.388851] Successfully parsed message: response
+[2025-08-05T09:38:22.388947] Message sent to MCP server

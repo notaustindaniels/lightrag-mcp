@@ -1,0 +1,6 @@
+{
+  "rag-server": {
+    "command": "/Users/austin/mcp_server/myvenv/bin/python3",
+    "args": ["/Users/austin/mcp_server/rag_mcp_server.py"]
+  }
+}

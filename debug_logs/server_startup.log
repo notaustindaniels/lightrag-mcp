@@ -1,0 +1,35 @@
+[2025-08-05T07:46:23.262419] === RAG MCP Server Wrapped Starting ===
+[2025-08-05T07:46:23.262715] Python version: 3.10.12 | packaged by conda-forge | (main, Jun 23 2023, 22:41:52) [Clang 15.0.7 ]
+[2025-08-05T07:46:23.262779] Working directory: /Users/austin/mcp_server
+[2025-08-05T07:46:23.262810] Server initialized with JSON preprocessing enabled
+[2025-08-05T07:47:41.950289] === RAG MCP Server Wrapped Starting ===
+[2025-08-05T07:47:41.950593] Python version: 3.10.12 | packaged by conda-forge | (main, Jun 23 2023, 22:41:52) [Clang 15.0.7 ]
+[2025-08-05T07:47:41.950658] Working directory: /Users/austin/mcp_server
+[2025-08-05T07:47:41.950688] Server initialized with JSON preprocessing enabled
+[2025-08-05T09:10:39.973832] === RAG MCP Server Wrapped Starting ===
+[2025-08-05T09:10:39.974037] Python version: 3.10.12 | packaged by conda-forge | (main, Jun 23 2023, 22:41:52) [Clang 15.0.7 ]
+[2025-08-05T09:10:39.974086] Working directory: /
+[2025-08-05T09:10:39.974118] Server initialized with JSON preprocessing enabled
+[2025-08-05T09:10:39.974154] Main entry point reached
+[2025-08-05T09:10:39.976261] run_server_with_custom_stdio called
+[2025-08-05T09:10:39.976871] Custom stdio server created, starting MCP server...
+[2025-08-05T09:10:39.977835] stdin_reader started
+[2025-08-05T09:10:39.977868] Waiting for input from stdin...
+[2025-08-05T09:11:02.712458] === RAG MCP Server Wrapped Starting ===
+[2025-08-05T09:11:02.712658] Python version: 3.10.12 | packaged by conda-forge | (main, Jun 23 2023, 22:41:52) [Clang 15.0.7 ]
+[2025-08-05T09:11:02.712781] Working directory: /
+[2025-08-05T09:11:02.712919] Server initialized with JSON preprocessing enabled
+[2025-08-05T09:11:02.712987] Main entry point reached
+[2025-08-05T09:11:02.717929] run_server_with_custom_stdio called
+[2025-08-05T09:11:02.720295] Custom stdio server created, starting MCP server...
+[2025-08-05T09:11:02.723631] stdin_reader started
+[2025-08-05T09:11:02.724030] Waiting for input from stdin...
+[2025-08-05T09:38:22.382639] === RAG MCP Server Wrapped Starting ===
+[2025-08-05T09:38:22.382995] Python version: 3.10.12 | packaged by conda-forge | (main, Jun 23 2023, 22:41:52) [Clang 15.0.7 ]
+[2025-08-05T09:38:22.383042] Working directory: /
+[2025-08-05T09:38:22.383068] Server initialized with JSON preprocessing enabled
+[2025-08-05T09:38:22.383104] Main entry point reached
+[2025-08-05T09:38:22.385244] run_server_with_custom_stdio called
+[2025-08-05T09:38:22.385926] Custom stdio server created, starting MCP server...
+[2025-08-05T09:38:22.387048] stdin_reader started
+[2025-08-05T09:38:22.387106] Waiting for input from stdin...

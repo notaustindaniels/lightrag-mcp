@@ -1,0 +1,4 @@
+[2025-08-05T09:10:39.979888] Error in run_server_with_custom_stdio: unhandled errors in a TaskGroup (1 sub-exception)
+[2025-08-05T09:10:39.980256] Server crashed with error: unhandled errors in a TaskGroup (1 sub-exception)
+[2025-08-05T09:38:22.389719] Error in run_server_with_custom_stdio: unhandled errors in a TaskGroup (1 sub-exception)
+[2025-08-05T09:38:22.390187] Server crashed with error: unhandled errors in a TaskGroup (1 sub-exception)

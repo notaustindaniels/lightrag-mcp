@@ -1,0 +1,38 @@
+{
+    "mcpServers": {
+      "sequential-thinking": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-sequential-thinking"
+        ]
+      },
+      "rag-server": {
+        "command": "/Users/austin/mcp_server/myvenv/bin/python3",
+        "args": ["/Users/austin/mcp_server/rag_mcp_server_wrapped.py"]
+      },
+      "brave-search": {
+        "command": "npx",
+        "args": [
+          "-y",
+          "@modelcontextprotocol/server-brave-search"
+        ],
+        "env": {
+          "BRAVE_API_KEY": "BSARqkGYlfjq9h4yxPMpLGvMxLj_NtR"
+        }
+      },
+      "tavily-mcp": {
+        "command": "npx",
+        "args": ["-y", "tavily-mcp@0.1.4"],
+        "env": {
+          "TAVILY_API_KEY": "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"
+        },
+        "disabled": false,
+        "autoApprove": []
+      },
+      "context7": {
+        "command": "npx",
+        "args": ["-y", "@upstash/context7-mcp@latest"]
+      }
+    }
+  }

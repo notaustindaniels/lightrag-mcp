@@ -1,0 +1,1 @@
+{"method":"tools/call","params":{"name":"query_rag","arguments":{"query":"After Inc game overview","sources":"[\"After Inc\"]"}},"jsonrpc":"2.0","id":21}
